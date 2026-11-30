@@ -1,0 +1,19 @@
+/* Minimal custom styles: font and hero background only */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0d2b45 0%, #1f6f8b 100%);
+}
+
+section[id] {
+  scroll-margin-top: 56px;
+}
+
+.avatar {
+  width: 220px;
+  height: 220px;
+  font-size: 4.5rem;
+  background: linear-gradient(135deg, #0d2b45 0%, #1f6f8b 100%);
+}
